@@ -12,7 +12,7 @@ namespace OrderConsumer
             {
                 var config = new ConsumerConfig
                 {
-                    BootstrapServers = "localhost:9092",
+                    BootstrapServers = "localhost:29092",
                     GroupId = Guid.NewGuid().ToString(), // always new group
                     AutoOffsetReset = AutoOffsetReset.Earliest,
                     EnableAutoCommit = true

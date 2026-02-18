@@ -12,7 +12,7 @@ namespace OrderApi.Services
         {
             _config = new ProducerConfig
             {
-                BootstrapServers = "localhost:9092"
+                BootstrapServers = "localhost:29092"
             };
         }
 
@@ -20,7 +20,7 @@ namespace OrderApi.Services
         {
             var config = new ProducerConfig
             {
-                BootstrapServers = "localhost:9092"
+                BootstrapServers = "localhost:29092"
             };
 
             using var producer = new ProducerBuilder<Null, string>(config).Build();
